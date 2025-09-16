@@ -1,6 +1,7 @@
 import { continueRender, delayRender, staticFile } from "remotion";
 
 export const TheBoldFont = `TheBoldFont`;
+export const RobotoBold = `RobotoBold`;
 
 let loaded = false;
 
@@ -13,13 +14,24 @@ export const loadFont = async (): Promise<void> => {
 
   loaded = true;
 
-  const font = new FontFace(
+  const theBoldFont = new FontFace(
     TheBoldFont,
     `url('${staticFile("theboldfont.ttf")}') format('truetype')`,
   );
 
-  await font.load();
-  document.fonts.add(font);
+  const robotoBoldFont = new FontFace(
+    RobotoBold,
+    `url('${staticFile("Roboto-Bold.ttf")}') format('truetype')`,
+  );
+
+  const loadedFonts = await Promise.all([
+    theBoldFont.load(),
+    robotoBoldFont.load()
+  ]);
+
+  loadedFonts.forEach(font => {
+    document.fonts.add(font);
+  });
 
   continueRender(waitForFont);
 };

@@ -762,6 +762,13 @@
     "@remotion/compositor-linux-x64-musl" "4.0.347"
     "@remotion/compositor-win32-x64-msvc" "4.0.347"
 
+"@remotion/skia@^4.0.0":
+  version "4.0.347"
+  resolved "https://registry.yarnpkg.com/@remotion/skia/-/skia-4.0.347.tgz#7a5ebc657149899005b77496d6ba340b1715e08d"
+  integrity sha512-+NsfbBldulwoXrciLiGe6frpagoV5Auv/AazE6C7UvhHZqEcdwW/JM3JDGA8BmnN6Ly2ualCd6wccZAji8GH6w==
+  dependencies:
+    remotion "4.0.347"
+
 "@remotion/streaming@4.0.347":
   version "4.0.347"
   resolved "https://registry.yarnpkg.com/@remotion/streaming/-/streaming-4.0.347.tgz#b7c4d7614d0316f4d155f102400b6fcffc99a30d"
@@ -844,6 +851,14 @@
   integrity sha512-JfnKBGYXGQVPHxQspc6IXPqtXP7/NeB9JZuIzm4Vf8abzy69xNjRAkw780I6Inrwfx/Uohgx/3Sk6ELKd3j2IA==
   dependencies:
     remotion "4.0.347"
+
+"@shopify/react-native-skia@2.0.0":
+  version "2.0.0"
+  resolved "https://registry.yarnpkg.com/@shopify/react-native-skia/-/react-native-skia-2.0.0.tgz#4dffaa1e573152be85ccbf4ff76075e9fc2c07d8"
+  integrity sha512-h7nKK3wABX4E4yOlyXDryfA+rBKw1zkfOOiTWQ6gqCn4kACNBnPSrmkTTWnoers+axgSFSqudhcZh0teaa3QHA==
+  dependencies:
+    canvaskit-wasm "0.40.0"
+    react-reconciler "0.31.0"
 
 "@tailwindcss/node@4.1.1":
   version "4.1.1"
@@ -937,6 +952,11 @@
     "@tailwindcss/oxide" "4.1.1"
     postcss "^8.4.41"
     tailwindcss "4.1.1"
+
+"@types/dom-webcodecs@0.1.11":
+  version "0.1.11"
+  resolved "https://registry.yarnpkg.com/@types/dom-webcodecs/-/dom-webcodecs-0.1.11.tgz#2e36e5cc71789551f107e2fe15d956845fa19567"
+  integrity sha512-yPEZ3z7EohrmOxbk/QTAa0yonMFkNkjnVXqbGb7D4rMr+F1dGQ8ZUFxXkyLLJuiICPejZ0AZE9Rrk9wUCczx4A==
 
 "@types/eslint-scope@^3.7.7":
   version "3.7.7"
@@ -1192,6 +1212,11 @@
     "@webassemblyjs/ast" "1.14.1"
     "@xtuc/long" "4.2.2"
 
+"@webgpu/types@0.1.21":
+  version "0.1.21"
+  resolved "https://registry.yarnpkg.com/@webgpu/types/-/types-0.1.21.tgz#b181202daec30d66ccd67264de23814cfd176d3a"
+  integrity sha512-pUrWq3V5PiSGFLeLxoGqReTZmiiXwY3jRkIG5sLLKjyqNxrwm/04b4nw7LSmGWJcKk59XOM/YRTUwOzo4MMlow==
+
 "@xtuc/ieee754@^1.2.0":
   version "1.2.0"
   resolved "https://registry.yarnpkg.com/@xtuc/ieee754/-/ieee754-1.2.0.tgz#eef014a3145ae477a1cbc00cd1e552336dceb790"
@@ -1349,6 +1374,13 @@ caniuse-lite@^1.0.30001702, caniuse-lite@^1.0.30001741:
   version "1.0.30001741"
   resolved "https://registry.yarnpkg.com/caniuse-lite/-/caniuse-lite-1.0.30001741.tgz#67fb92953edc536442f3c9da74320774aa523143"
   integrity sha512-QGUGitqsc8ARjLdgAfxETDhRbJ0REsP6O3I96TAth/mVjh2cYzN2u+3AzPP3aVSm2FehEItaJw1xd+IGBXWeSw==
+
+canvaskit-wasm@0.40.0:
+  version "0.40.0"
+  resolved "https://registry.yarnpkg.com/canvaskit-wasm/-/canvaskit-wasm-0.40.0.tgz#61a77657259fddfc0025ad1c3f57ac8d4d5850ff"
+  integrity sha512-Od2o+ZmoEw9PBdN/yCGvzfu0WVqlufBPEWNG452wY7E9aT8RBE+ChpZF526doOlg7zumO4iCS+RAeht4P0Gbpw==
+  dependencies:
+    "@webgpu/types" "0.1.21"
 
 chalk@^4.0.0:
   version "4.1.2"
@@ -2674,6 +2706,13 @@ react-dom@19.0.0:
   version "19.0.0"
   resolved "https://registry.yarnpkg.com/react-dom/-/react-dom-19.0.0.tgz#43446f1f01c65a4cd7f7588083e686a6726cfb57"
   integrity sha512-4GV5sHFG0e/0AD4X+ySy6UJd3jVl1iNsNHdpad0qhABJ11twS3TTBnseqsKurKcsNqCEFeGL3uLpVChpIO3QfQ==
+  dependencies:
+    scheduler "^0.25.0"
+
+react-reconciler@0.31.0:
+  version "0.31.0"
+  resolved "https://registry.yarnpkg.com/react-reconciler/-/react-reconciler-0.31.0.tgz#6b7390fe8fab59210daf523d7400943973de1458"
+  integrity sha512-7Ob7Z+URmesIsIVRjnLoDGwBEG/tVitidU0nMsqX/eeJaLY89RISO/10ERe0MqmzuKUUB1rmY+h1itMbUHg9BQ==
   dependencies:
     scheduler "^0.25.0"
 
