@@ -5,13 +5,11 @@
 
 import { Config } from "@remotion/cli/config";
 import { enableTailwind } from '@remotion/tailwind-v4';
-import {enableSkia} from '@remotion/skia/enable';
 
 Config.setVideoImageFormat("jpeg");
 Config.setOverwriteOutput(true);
 Config.overrideWebpackConfig(async (currentConfig) => {
   let updatedConfig = enableTailwind(currentConfig);
-  updatedConfig = await enableSkia(updatedConfig);
   return updatedConfig;
 });
 Config.setConcurrency(2);
