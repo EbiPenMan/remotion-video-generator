@@ -12,7 +12,7 @@ export const Main: React.FC = () => {
   return (
     <Series>
       <Series.Sequence durationInFrames={120}>
-        <CaptionedVideo src={staticFile("sample-video.mp4")} />
+        <CaptionedVideo src={staticFile("0918.mp4")} />
       </Series.Sequence>
       <Series.Sequence durationInFrames={120}>
         <Overlay />

@@ -4,7 +4,7 @@ import path from "node:path";
 export const WHISPER_PATH = path.join(process.cwd(), "whisper.cpp");
 
 // The version of Whisper.cpp to install
-export const WHISPER_VERSION = "1.6.0";
+export const WHISPER_VERSION = "1.7.6";
 
 // Which model to use.
 // | Model            | Disk   | Mem      |
@@ -26,7 +26,8 @@ export const WHISPER_VERSION = "1.6.0";
 /**
  * @type {import('@remotion/install-whisper-cpp').WhisperModel}
  */
-export const WHISPER_MODEL = "tiny.en";
+// export const WHISPER_MODEL = "tiny.en";
+export const WHISPER_MODEL = "large-v3-turbo";
 
 // Language to transcribe
 // If you set another language than 'en', remove .en from the WHISPER_MODEL

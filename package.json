@@ -11,13 +11,13 @@
     "@remotion/animation-utils": "4.0.347",
     "@remotion/layout-utils": "4.0.347",
     "@remotion/media-utils": "4.0.347",
+    "@remotion/tailwind-v4": "4.0.347",
+    "@remotion/google-fonts": "4.0.347",
     "react": "19.0.0",
     "react-dom": "19.0.0",
     "remotion": "4.0.347",
     "zod": "3.22.3",
-    "@remotion/tailwind-v4": "4.0.347",
-    "tailwindcss": "4.0.0",
-    "@remotion/google-fonts": "^4.0.0"
+    "tailwindcss": "4.0.0"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.347",
